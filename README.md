@@ -48,6 +48,12 @@ To get started with Forge, run the command below:
 npx forgecode@latest
 ```
 
+Or install with the install script:
+
+```bash
+curl -fsSL https://install.antinomy.ai | sh
+```
+
 On first run, Forge will guide you through setting up your AI provider credentials using the interactive login flow. Alternatively, you can configure providers beforehand:
 
 ```bash
